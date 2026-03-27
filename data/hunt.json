@@ -1,0 +1,1872 @@
+{
+  "name": "HuntFramework",
+  "type": "folder",
+  "children": [
+    {
+      "name": "Frameworks & Methods",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Playbooks",
+          "type": "folder",
+          "children": [
+            {
+              "name": "ThreatHunter-Playbook",
+              "type": "url",
+              "url": "https://threathunterplaybook.com/",
+              "description": "Playbook comunitario de threat hunting con notebooks Jupyter"
+            },
+            {
+              "name": "DFIR - The Definitive Compendium",
+              "type": "url",
+              "url": "https://aboutdfir.com/",
+              "description": "Recurso/wiki de referencia metodológica para DFIR"
+            },
+            {
+              "name": "DFIR Cheat Sheet",
+              "type": "url",
+              "url": "https://dfircheatsheet.github.io/",
+              "description": "Cheat sheet del proceso de respuesta a incidentes y forensia"
+            },
+            {
+              "name": "Incident Response Template",
+              "type": "url",
+              "url": "https://docs.google.com/spreadsheets/d/1-my6UcRZvTGAg7VaNbA-n4HtNIGIrhBgIwKLQznlRvs/edit#gid=0",
+              "description": "Template de Google Sheets para gestión de incidentes"
+            },
+            {
+              "name": "Sigma Detection Engineering Wiki",
+              "type": "url",
+              "url": "https://github.com/SigmaHQ/sigma/wiki",
+              "description": "Guía de escritura de reglas Sigma y metodología de detection engineering"
+            },
+            {
+              "name": "TaHiTI Whitepaper",
+              "type": "url",
+              "url": "https://github.com/marcusbakker/presentations/blob/master/TaHiTI-Threat-Hunting-Methodology-whitepaper.pdf",
+              "description": "Estándar europeo de hunting estructurado (Dutch Payments Association)"
+            },
+            {
+              "name": "PEAK Framework (Splunk)",
+              "type": "url",
+              "url": "https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html",
+              "description": "Framework hypothesis-driven + M-ATH (model-assisted threat hunting) de Splunk"
+            },
+            {
+              "name": "PEAK GitHub",
+              "type": "url",
+              "url": "https://github.com/splunk/PEAK",
+              "description": "Plantillas y contenido del PEAK Threat Hunting Framework"
+            },
+            {
+              "name": "Hunting Maturity Model (Sqrrl Archive)",
+              "type": "url",
+              "url": "https://www.threathunting.net/sqrrl-archive",
+              "description": "HMM0-HMM4: modelo fundacional de madurez de threat hunting de Sqrrl"
+            },
+            {
+              "name": "Pyramid of Pain",
+              "type": "url",
+              "url": "http://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html",
+              "description": "Jerarquía de indicadores según el coste para el adversario — referencia conceptual clave"
+            }
+          ]
+        },
+        {
+          "name": "Threat Modeling",
+          "type": "folder",
+          "children": [
+            {
+              "name": "STRIDE / PASTA (OWASP)",
+              "type": "url",
+              "url": "https://owasp.org/www-community/Threat_Modeling",
+              "description": "Metodologías de threat modeling: STRIDE, PASTA y otras (OWASP)"
+            },
+            {
+              "name": "VECTR",
+              "type": "url",
+              "url": "https://vectr.io/",
+              "description": "Plataforma de seguimiento y reporting de ejercicios purple team"
+            }
+          ]
+        },
+        {
+          "name": "Detection Engineering",
+          "type": "folder",
+          "children": [
+            {
+              "name": "SigmaHQ Rules (F)",
+              "type": "url",
+              "url": "https://github.com/SigmaHQ/sigma",
+              "description": "Repositorio de reglas de detección genéricas agnósticas al SIEM"
+            },
+            {
+              "name": "Uncoder.io",
+              "type": "url",
+              "url": "https://uncoder.io/",
+              "description": "Convierte reglas Sigma a Splunk, ELK, QRadar y otros SIEMs"
+            },
+            {
+              "name": "Sigconverter.io",
+              "type": "url",
+              "url": "https://sigconverter.io/",
+              "description": "Conversor alternativo de reglas Sigma a múltiples plataformas"
+            },
+            {
+              "name": "MITRE Cyber Analytics Repository",
+              "type": "url",
+              "url": "https://car.mitre.org/",
+              "description": "Librería de analíticas de detección mapeadas a técnicas ATT&CK"
+            },
+            {
+              "name": "EQL Analytics Library",
+              "type": "url",
+              "url": "https://eqllib.readthedocs.io/en/latest/index.html",
+              "description": "Librería de analíticas EQL (Event Query Language) para Elastic"
+            },
+            {
+              "name": "Detection.fyi",
+              "type": "url",
+              "url": "https://detection.fyi/",
+              "description": "Buscador de reglas de detección Sigma, Yara y otras"
+            },
+            {
+              "name": "ETOpen Emerging Threats (F)",
+              "type": "url",
+              "url": "http://doc.emergingthreats.net/bin/view/Main/EmergingFAQ",
+              "description": "Reglas IDS/IPS open source para Snort/Suricata de Proofpoint"
+            },
+            {
+              "name": "YARA Forge",
+              "type": "url",
+              "url": "https://yarahq.github.io/",
+              "description": "Colección curada de reglas YARA en 3 tiers (core/extended/full)"
+            },
+            {
+              "name": "Yara-Rules/rules (F)",
+              "type": "url",
+              "url": "https://github.com/Yara-Rules/rules",
+              "description": "Repositorio clásico de reglas YARA categorizadas por malware, exploits y RATs"
+            },
+            {
+              "name": "elastic/detection-rules (F)",
+              "type": "url",
+              "url": "https://github.com/elastic/detection-rules",
+              "description": "Reglas de detección oficiales de Elastic, incluye directorio /hunting con queries listas"
+            }
+          ]
+        },
+        {
+          "name": "Adversary Simulation",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Atomic Red Team (F)",
+              "type": "url",
+              "url": "https://atomicredteam.io/atomics/",
+              "description": "Tests atómicos mapeados a ATT&CK para validar detecciones"
+            },
+            {
+              "name": "Stratus Red Team (Datadog)",
+              "type": "url",
+              "url": "https://github.com/DataDog/stratus-red-team",
+              "description": "Atomic Red Team para cloud: emulación de adversarios en AWS, Azure y GCP"
+            },
+            {
+              "name": "MITRE CALDERA (F)",
+              "type": "url",
+              "url": "https://caldera.mitre.org/",
+              "description": "Framework de emulación de adversarios automatizado de MITRE, basado en ATT&CK"
+            },
+            {
+              "name": "Infection Monkey (T/F)",
+              "type": "url",
+              "url": "https://www.infectmonkey.com/",
+              "description": "Simulación de brechas y ataques (BAS) open source de Guardicore/Akamai"
+            },
+            {
+              "name": "Adversary Emulation Library (CTID)",
+              "type": "url",
+              "url": "https://github.com/center-for-threat-informed-defense/adversary_emulation_library",
+              "description": "Planes de emulación de adversarios reales (APTs) del Center for Threat-Informed Defense"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MITRE ATT&CK",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Tactics & Techniques",
+          "type": "folder",
+          "children": [
+            {
+              "name": "ATT&CK Navigator",
+              "type": "url",
+              "url": "https://mitre-attack.github.io/attack-navigator/",
+              "description": "Mapa de calor interactivo para visualizar cobertura de técnicas ATT&CK"
+            },
+            {
+              "name": "ATT&CK Matrix (Enterprise)",
+              "type": "url",
+              "url": "https://attack.mitre.org/",
+              "description": "Matriz completa de tácticas y técnicas ATT&CK para entornos Enterprise"
+            },
+            {
+              "name": "Top ATT&CK Techniques",
+              "type": "url",
+              "url": "https://top-attack-techniques.mitre-engenuity.org/",
+              "description": "Ranking de las técnicas ATT&CK más prevalentes según datos reales"
+            },
+            {
+              "name": "ATT&CK Matrix (Cloud)",
+              "type": "url",
+              "url": "https://attack.mitre.org/matrices/enterprise/cloud/",
+              "description": "Técnicas ATT&CK específicas para entornos cloud"
+            },
+            {
+              "name": "D3FEND",
+              "type": "url",
+              "url": "https://d3fend.mitre.org/",
+              "description": "Grafo de conocimiento de contramedidas defensivas de MITRE"
+            }
+          ]
+        },
+        {
+          "name": "APT Groups",
+          "type": "folder",
+          "children": [
+            {
+              "name": "ATT&CK Groups",
+              "type": "url",
+              "url": "https://attack.mitre.org/groups/",
+              "description": "Grupos de amenaza rastreados por MITRE con sus TTPs documentadas"
+            },
+            {
+              "name": "Malpedia",
+              "type": "url",
+              "url": "https://malpedia.caad.fkie.fraunhofer.de/actors",
+              "description": "Perfiles de actores de amenaza vinculados a familias de malware"
+            },
+            {
+              "name": "ThaiCERT APT Encyclopedia",
+              "type": "url",
+              "url": "https://apt.etda.or.th/cgi-bin/aptgroups.cgi",
+              "description": "Enciclopedia de grupos APT con aliases y atribuciones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Threat Intelligence",
+      "type": "folder",
+      "children": [
+        {
+          "name": "IOC Search",
+          "type": "folder",
+          "children": [
+            {
+              "name": "VirusTotal",
+              "type": "url",
+              "url": "https://www.virustotal.com/",
+              "description": "Análisis de ficheros, URLs, IPs y dominios con 70+ motores AV"
+            },
+            {
+              "name": "AbuseIPDB",
+              "type": "url",
+              "url": "https://www.abuseipdb.com/",
+              "description": "Base de datos colaborativa de IPs maliciosas reportadas"
+            },
+            {
+              "name": "Kaspersky OpenTip",
+              "type": "url",
+              "url": "https://opentip.kaspersky.com/",
+              "description": "Portal de análisis de IOCs (hashes, IPs, dominios) de Kaspersky"
+            },
+            {
+              "name": "IBM X-Force Exchange",
+              "type": "url",
+              "url": "https://exchange.xforce.ibmcloud.com/",
+              "description": "Plataforma interactiva de threat intelligence de IBM"
+            },
+            {
+              "name": "Cisco Talos Intelligence",
+              "type": "url",
+              "url": "https://www.talosintelligence.com/",
+              "description": "Threat intelligence y research del equipo Talos de Cisco"
+            },
+            {
+              "name": "Pulsedive",
+              "type": "url",
+              "url": "https://pulsedive.com/",
+              "description": "Plataforma comunitaria de enrichment de IOCs con scoring"
+            },
+            {
+              "name": "Urlscore.ai",
+              "type": "url",
+              "url": "https://urlscore.ai/",
+              "description": "Scoring de riesgo de URLs con análisis de contenido"
+            },
+            {
+              "name": "WebRoot BrightCloud",
+              "type": "url",
+              "url": "https://www.brightcloud.com/tools/url-ip-lookup.php",
+              "description": "Lookup de categorización y reputación de URL/IP"
+            },
+            {
+              "name": "Tor Bulk Exit List",
+              "type": "url",
+              "url": "https://metrics.torproject.org/collector.html",
+              "description": "Lista oficial de IPs de salida de la red Tor para bloqueo/detección"
+            },
+            {
+              "name": "TOR Node List",
+              "type": "url",
+              "url": "https://www.dan.me.uk/tornodes",
+              "description": "Lista de nodos Tor (entrada, salida, relay) actualizada"
+            }
+          ]
+        },
+        {
+          "name": "Threat Feeds",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Feodo Tracker",
+              "type": "url",
+              "url": "https://feodotracker.abuse.ch/",
+              "description": "Tracking de infraestructura C2 (Emotet, TrickBot, Cobalt Strike) — abuse.ch"
+            },
+            {
+              "name": "URLhaus",
+              "type": "url",
+              "url": "https://urlhaus.abuse.ch/",
+              "description": "Base de datos de URLs de distribución de malware — abuse.ch"
+            },
+            {
+              "name": "ThreatFox",
+              "type": "url",
+              "url": "https://threatfox.abuse.ch/",
+              "description": "Plataforma de compartición de IOCs (IPs, dominios, URLs, hashes) — abuse.ch"
+            },
+            {
+              "name": "Cisco Talos Feeds",
+              "type": "url",
+              "url": "https://www.talosintelligence.com/",
+              "description": "Feeds de threat intelligence de Cisco Talos"
+            },
+            {
+              "name": "threatfeeds.io",
+              "type": "url",
+              "url": "https://threatfeeds.io/",
+              "description": "Directorio de feeds de threat intelligence con metadatos"
+            },
+            {
+              "name": "MS-ISAC Advisories (CIS)",
+              "type": "url",
+              "url": "https://www.cisecurity.org/resources/advisory/",
+              "description": "Alertas de seguridad para gobierno y sector público USA"
+            },
+            {
+              "name": "CISA Alerts (NCAS)",
+              "type": "url",
+              "url": "https://www.us-cert.gov/ncas/alerts",
+              "description": "Alertas oficiales de ciberseguridad de CISA (USA)"
+            },
+            {
+              "name": "Akamai Guardicore TI",
+              "type": "url",
+              "url": "https://threatintelligence.akamai.com/index.html",
+              "description": "Threat intelligence de segmentación y movimiento lateral de Akamai"
+            }
+          ]
+        },
+        {
+          "name": "Research Feeds",
+          "type": "folder",
+          "children": [
+            {
+              "name": "CISA All Advisories",
+              "type": "url",
+              "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+              "description": "Todos los advisories oficiales de CISA sobre amenazas y vulnerabilidades"
+            },
+            {
+              "name": "Unit 42 (Palo Alto)",
+              "type": "url",
+              "url": "https://unit42.paloaltonetworks.com/",
+              "description": "Research de amenazas del equipo de inteligencia de Palo Alto Networks"
+            },
+            {
+              "name": "Google Cloud / Mandiant TI",
+              "type": "url",
+              "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+              "description": "Blog de threat intelligence de Mandiant/Google Cloud"
+            },
+            {
+              "name": "The DFIR Report",
+              "type": "url",
+              "url": "https://thedfirreport.com/",
+              "description": "Informes detallados de intrusiones reales con TTPs, IOCs y timelines"
+            },
+            {
+              "name": "Red Canary Blog",
+              "type": "url",
+              "url": "https://redcanary.com/blog/",
+              "description": "Research y análisis de amenazas del equipo de Red Canary"
+            },
+            {
+              "name": "Logpoint Blog",
+              "type": "url",
+              "url": "https://logpoint.com/en/blog/",
+              "description": "Blog de seguridad de Logpoint con análisis de amenazas"
+            },
+            {
+              "name": "Know Your Adversary",
+              "type": "url",
+              "url": "https://www.knowyouradversary.ru/",
+              "description": "Blog de análisis de TTPs de actores de amenaza"
+            },
+            {
+              "name": "Tenable CVEs",
+              "type": "url",
+              "url": "https://www.tenable.com/cve",
+              "description": "Últimas CVEs publicadas y analizadas por Tenable Research"
+            },
+            {
+              "name": "Cyble Blog",
+              "type": "url",
+              "url": "https://cyble.com/blog/",
+              "description": "Threat intelligence y research de Cyble"
+            },
+            {
+              "name": "Cybereason Blog",
+              "type": "url",
+              "url": "https://www.cybereason.com/blog/",
+              "description": "Research de amenazas y análisis de malware de Cybereason"
+            },
+            {
+              "name": "Fortinet FortiGuard Labs",
+              "type": "url",
+              "url": "https://www.fortinet.com/blog/threat-research",
+              "description": "Research de amenazas del laboratorio FortiGuard de Fortinet"
+            },
+            {
+              "name": "Cisco Talos Blog",
+              "type": "url",
+              "url": "https://blog.talosintelligence.com/",
+              "description": "Blog oficial del equipo de inteligencia de amenazas de Cisco Talos"
+            },
+            {
+              "name": "Kaspersky Securelist",
+              "type": "url",
+              "url": "https://securelist.com/",
+              "description": "Research de amenazas avanzadas y APTs de Kaspersky"
+            },
+            {
+              "name": "VMware Threat Analysis Unit",
+              "type": "url",
+              "url": "https://blogs.vmware.com/security/threat-analysis-unit/",
+              "description": "Blog del Threat Analysis Unit de VMware/Broadcom"
+            },
+            {
+              "name": "Malware Traffic Analysis",
+              "type": "url",
+              "url": "https://www.malware-traffic-analysis.net/",
+              "description": "Análisis de tráfico de red de malware con PCAPs descargables"
+            },
+            {
+              "name": "Trend Micro Research",
+              "type": "url",
+              "url": "https://www.trendmicro.com/en_us/research.html",
+              "description": "Research de amenazas y análisis técnico de Trend Micro"
+            },
+            {
+              "name": "Elastic Security Labs",
+              "type": "url",
+              "url": "https://www.elastic.co/security-labs/",
+              "description": "Research de seguridad y detecciones del equipo de Elastic"
+            },
+            {
+              "name": "Check Point Research",
+              "type": "url",
+              "url": "https://research.checkpoint.com/",
+              "description": "Blog de investigación de amenazas de Check Point"
+            },
+            {
+              "name": "Wiz Blog",
+              "type": "url",
+              "url": "https://www.wiz.io/blog",
+              "description": "Research de seguridad cloud de Wiz"
+            },
+            {
+              "name": "Sekoia Blog",
+              "type": "url",
+              "url": "https://blog.sekoia.io/",
+              "description": "Threat intelligence y análisis de APTs de Sekoia"
+            },
+            {
+              "name": "Huntress Blog",
+              "type": "url",
+              "url": "https://www.huntress.com/blog",
+              "description": "Research y análisis de amenazas del equipo de Huntress"
+            },
+            {
+              "name": "VirusTotal Blog",
+              "type": "url",
+              "url": "https://blog.virustotal.com/",
+              "description": "Blog oficial de VirusTotal con análisis de familias de malware"
+            },
+            {
+              "name": "Team Cymru Blog",
+              "type": "url",
+              "url": "https://www.team-cymru.com/blog",
+              "description": "Inteligencia de amenazas de red de Team Cymru"
+            },
+            {
+              "name": "SentinelLabs",
+              "type": "url",
+              "url": "https://www.sentinelone.com/labs/",
+              "description": "Research de malware avanzado y APTs de SentinelOne"
+            },
+            {
+              "name": "RansomwareLive",
+              "type": "url",
+              "url": "https://ransomware.live/",
+              "description": "Seguimiento en tiempo real de grupos ransomware activos y víctimas"
+            }
+          ]
+        },
+        {
+          "name": "Threat Maps",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Kaspersky Cybermap",
+              "type": "url",
+              "url": "https://cybermap.kaspersky.com/",
+              "description": "Mapa de amenazas cibernéticas en tiempo real de Kaspersky"
+            },
+            {
+              "name": "CheckPoint Threat Map",
+              "type": "url",
+              "url": "https://threatmap.checkpoint.com/",
+              "description": "Mapa de ataques en vivo de Check Point"
+            },
+            {
+              "name": "Radware Live Threat Map",
+              "type": "url",
+              "url": "https://livethreatmap.radware.com/",
+              "description": "Mapa de amenazas en tiempo real de Radware"
+            },
+            {
+              "name": "Fortinet Threat Map",
+              "type": "url",
+              "url": "https://fortiguard.fortinet.com/threat-map",
+              "description": "Mapa de brotes de amenazas de FortiGuard"
+            }
+          ]
+        },
+        {
+          "name": "Sharing Platforms",
+          "type": "folder",
+          "children": [
+            {
+              "name": "MISP Project (F)",
+              "type": "url",
+              "url": "https://www.misp-project.org/",
+              "description": "Plataforma open source de compartición de threat intelligence"
+            },
+            {
+              "name": "OpenCTI (F)",
+              "type": "url",
+              "url": "https://github.com/OpenCTI-Platform/opencti",
+              "description": "Plataforma open source de CTI con grafo de conocimiento"
+            },
+            {
+              "name": "AlienVault OTX",
+              "type": "url",
+              "url": "https://otx.alienvault.com/",
+              "description": "Open Threat Exchange — comunidad de compartición de IOCs"
+            },
+            {
+              "name": "Orkl.eu",
+              "type": "url",
+              "url": "https://orkl.eu/",
+              "description": "Librería de informes de threat intelligence de múltiples vendors"
+            }
+          ]
+        },
+        {
+          "name": "Phishing Analysis",
+          "type": "folder",
+          "children": [
+            {
+              "name": "PhishTool",
+              "type": "url",
+              "url": "https://app.phishtool.com/",
+              "description": "Análisis forense de emails phishing: cabeceras, URLs, adjuntos"
+            },
+            {
+              "name": "MXToolBox Email Headers",
+              "type": "url",
+              "url": "https://mxtoolbox.com/EmailHeaders.aspx",
+              "description": "Análisis de cabeceras de email para trazar origen y detectar spoofing"
+            },
+            {
+              "name": "PhishTank",
+              "type": "url",
+              "url": "https://www.phishtank.com/",
+              "description": "Base de datos comunitaria de URLs phishing verificadas"
+            },
+            {
+              "name": "OpenPhish",
+              "type": "url",
+              "url": "https://openphish.com/",
+              "description": "Feed de URLs phishing activas detectadas automáticamente"
+            },
+            {
+              "name": "dmarcian",
+              "type": "url",
+              "url": "https://dmarcian.com/",
+              "description": "Análisis y visualización de registros DMARC/SPF/DKIM"
+            }
+          ]
+        },
+        {
+          "name": "Annual Reports",
+          "type": "folder",
+          "children": [
+            {
+              "name": "CrowdStrike Global Threat Report",
+              "type": "url",
+              "url": "https://www.crowdstrike.com/global-threat-report/",
+              "description": "Informe anual de CrowdStrike sobre el panorama de amenazas globales"
+            },
+            {
+              "name": "M-Trends (Mandiant/Google)",
+              "type": "url",
+              "url": "https://www.mandiant.com/m-trends",
+              "description": "Informe anual Mandiant basado en investigaciones de respuesta a incidentes"
+            },
+            {
+              "name": "DBIR (Verizon)",
+              "type": "url",
+              "url": "https://www.verizon.com/business/resources/reports/dbir/",
+              "description": "Data Breach Investigations Report — referencia fundamental de estadísticas breach"
+            },
+            {
+              "name": "ENISA Threat Landscape",
+              "type": "url",
+              "url": "https://www.enisa.europa.eu/topics/threat-risk-management/threats-and-trends",
+              "description": "Informe anual de la Agencia de Ciberseguridad de la UE"
+            },
+            {
+              "name": "IBM X-Force Threat Intelligence Index",
+              "type": "url",
+              "url": "https://www.ibm.com/reports/threat-intelligence",
+              "description": "Informe anual de IBM sobre tendencias de amenazas y vectores de ataque"
+            },
+            {
+              "name": "Red Canary Threat Detection Report",
+              "type": "url",
+              "url": "https://redcanary.com/resources/guides/threat-detection-report/",
+              "description": "Informe de Red Canary centrado en técnicas ATT&CK más detectadas"
+            },
+            {
+              "name": "Dragos ICS/OT Year in Review",
+              "type": "url",
+              "url": "https://www.dragos.com/year-in-review/",
+              "description": "Revisión anual de amenazas específicas para entornos ICS/OT industriales"
+            },
+            {
+              "name": "Hi-Tech Crime Trends (Group-IB)",
+              "type": "url",
+              "url": "https://www.group-ib.com/landing/high-tech-crime-trends-2025/",
+              "description": "Informe de Group-IB sobre cibercriminalidad y tendencias de alto nivel técnico"
+            },
+            {
+              "name": "Kaspersky MDR & IR Reports",
+              "type": "url",
+              "url": "https://www.kaspersky.com/enterprise-security/resources/reports/mdr-ir-analyst-reports",
+              "description": "Informes de Kaspersky sobre MDR e Incident Response"
+            },
+            {
+              "name": "APWG Phishing Activity Trends",
+              "type": "url",
+              "url": "https://apwg.org/trendsreports/",
+              "description": "Estadísticas trimestrales de actividad phishing del APWG"
+            },
+            {
+              "name": "ACSC Cyber Threat Report",
+              "type": "url",
+              "url": "https://www.cyber.gov.au/about-us/reports-and-statistics/asd-cyber-threat-report-july-2022-june-2023",
+              "description": "Informe anual del Centro de Ciberseguridad Australiano"
+            },
+            {
+              "name": "BSSN Indonesia Cyber Report",
+              "type": "url",
+              "url": "https://www.bssn.go.id/monitoring-keamanan-siber/",
+              "description": "Monitorización y reportes de ciberseguridad del BSSN de Indonesia"
+            },
+            {
+              "name": "Threat Intel Reports (mthcht)",
+              "type": "url",
+              "url": "https://mthcht.github.io/ThreatIntel-Reports/",
+              "description": "Recopilación de informes de threat intelligence de múltiples fuentes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Log Sources & Telemetry",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Windows Events",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Windows Security Log Encyclopedia",
+              "type": "url",
+              "url": "https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/",
+              "description": "Referencia de todos los Event IDs de Windows Security con descripción"
+            },
+            {
+              "name": "What2Log",
+              "type": "url",
+              "url": "https://what2log.com/windows/",
+              "description": "Guía de política de logging: qué eventos habilitar en Windows"
+            },
+            {
+              "name": "The RULER Project (AV Logs)",
+              "type": "url",
+              "url": "https://ruler-project.github.io/ruler-project/RULER/av/",
+              "description": "Lista de fuentes de log de antivirus para análisis y correlación"
+            },
+            {
+              "name": "Sysmon Reference",
+              "type": "url",
+              "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon",
+              "description": "Referencia oficial de eventos y configuración de Sysmon"
+            },
+            {
+              "name": "Chainsaw (T/F)",
+              "type": "url",
+              "url": "https://github.com/WithSecureLabs/chainsaw",
+              "description": "Triage rápido de logs de eventos Windows con reglas Sigma"
+            },
+            {
+              "name": "DeepBlueCLI (T/F)",
+              "type": "url",
+              "url": "https://github.com/sans-blue-team/DeepBlueCLI",
+              "description": "Análisis de Windows Event Logs para detección de ataques (SANS Blue Team)"
+            }
+          ]
+        },
+        {
+          "name": "Sysmon / Logging Config",
+          "type": "folder",
+          "children": [
+            {
+              "name": "SwiftOnSecurity/sysmon-config",
+              "type": "url",
+              "url": "https://github.com/SwiftOnSecurity/sysmon-config",
+              "description": "Configuración Sysmon de referencia con comentarios que sirven como tutorial"
+            },
+            {
+              "name": "olafhartong/sysmon-modular",
+              "type": "url",
+              "url": "https://github.com/olafhartong/sysmon-modular",
+              "description": "Configuración Sysmon modular mapeada a ATT&CK, para equipos maduros"
+            }
+          ]
+        },
+        {
+          "name": "Cloud Logs",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Azure Sentinel Hunting Queries (F)",
+              "type": "url",
+              "url": "https://github.com/Azure/Azure-Sentinel/tree/master/Hunting%20Queries",
+              "description": "Cientos de queries KQL oficiales de Microsoft para Sentinel"
+            },
+            {
+              "name": "Microsoft 365 Defender Hunting Queries (F)",
+              "type": "url",
+              "url": "https://github.com/microsoft/Microsoft-365-Defender-Hunting-Queries",
+              "description": "Queries oficiales para Advanced Hunting en Microsoft Defender XDR"
+            },
+            {
+              "name": "GCP Security Analytics (F)",
+              "type": "url",
+              "url": "https://github.com/GoogleCloudPlatform/security-analytics",
+              "description": "Queries para Cloud Audit Logs, VPC Flow y DNS (YARA-L + SQL) en GCP"
+            },
+            {
+              "name": "AWS Threat Hunting (schwartz1375)",
+              "type": "url",
+              "url": "https://github.com/schwartz1375/Threat-Hunting-in-AWS",
+              "description": "Queries CloudTrail para Athena, ELK y Splunk en AWS"
+            },
+            {
+              "name": "TracecatHQ/hunts (F)",
+              "type": "url",
+              "url": "https://github.com/TracecatHQ/hunts",
+              "description": "Hunting con Polars sobre CloudTrail real (flaws.cloud)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Query Languages",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Splunk",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Splunk Security Content (F)",
+              "type": "url",
+              "url": "https://research.splunk.com/",
+              "description": "Librería oficial de detecciones y analíticas de seguridad de Splunk"
+            },
+            {
+              "name": "Splunk security_content (GitHub)",
+              "type": "url",
+              "url": "https://github.com/splunk/security_content",
+              "description": "Repositorio GitHub con reglas de detección para Splunk Enterprise Security"
+            },
+            {
+              "name": "The Threat Hunting Guide (Splunk)",
+              "type": "url",
+              "url": "https://www.splunk.com/en_us/blog/learn/threat-hunting.html",
+              "description": "Guía completa de threat hunting con Splunk del equipo oficial"
+            },
+            {
+              "name": "Hunting with Splunk: The Basics",
+              "type": "url",
+              "url": "https://www.splunk.com/en_us/blog/security/hunting-with-splunk-the-basics.html",
+              "description": "Introducción al threat hunting usando SPL en Splunk"
+            },
+            {
+              "name": "Process Hunting with a Process",
+              "type": "url",
+              "url": "https://www.splunk.com/en_us/blog/security/process-hunting-with-a-process.html",
+              "description": "Metodología de hunting de procesos maliciosos en Splunk"
+            },
+            {
+              "name": "Threat Hunting with Splunk",
+              "type": "url",
+              "url": "https://www.cyberdonald.com/post/threat-hunting-with-splunk",
+              "description": "Guía práctica de threat hunting en Splunk (cyberdonald)"
+            },
+            {
+              "name": "Threat Hunting Splunk Cheat Sheet",
+              "type": "url",
+              "url": "https://medium.com/@shunxianou/threat-hunting-on-splunk-beginner-cheat-sheet-mastering-sourcetypes-fields-of-interest-3dee5541b901",
+              "description": "Cheat sheet de hunting en Splunk: sourcetypes y campos de interés"
+            },
+            {
+              "name": "Splunk SPL/RegEx Cheat Sheet",
+              "type": "url",
+              "url": "https://www.splunk.com/en_us/blog/learn/splunk-cheat-sheet-query-spl-regex-commands.html",
+              "description": "Referencia rápida de SPL, RegEx y comandos de búsqueda en Splunk"
+            },
+            {
+              "name": "Data Filtering Techniques (Splunk)",
+              "type": "url",
+              "url": "https://www.splunk.com/en_us/blog/security/data-filtering-techniques.html",
+              "description": "3 técnicas esenciales de filtrado de datos para búsquedas eficientes"
+            },
+            {
+              "name": "Splunk Search Reference (docs)",
+              "type": "url",
+              "url": "https://docs.splunk.com/Documentation/Splunk/9.2.1/SearchReference/WhatsInThisManual",
+              "description": "Documentación oficial de referencia de comandos de búsqueda SPL"
+            },
+            {
+              "name": "splunkqueries (shauntdergrigorian)",
+              "type": "url",
+              "url": "https://github.com/shauntdergrigorian/splunkqueries",
+              "description": "Colección de queries Splunk de comunidad para análisis de seguridad"
+            },
+            {
+              "name": "Splunk-Search-Queries (secnnet)",
+              "type": "url",
+              "url": "https://github.com/secnnet/Splunk-Search-Queries",
+              "description": "Repositorio de queries Splunk orientadas a seguridad"
+            }
+          ]
+        },
+        {
+          "name": "CrowdStrike / LogScale",
+          "type": "folder",
+          "children": [
+            {
+              "name": "The Humio Library",
+              "type": "url",
+              "url": "https://library.humio.com/",
+              "description": "Librería de contenido y documentación de Humio/LogScale"
+            },
+            {
+              "name": "LogScale Query Language",
+              "type": "url",
+              "url": "https://library.humio.com/training/queries-filter-transform-aggregate.html",
+              "description": "Referencia del lenguaje de consulta de LogScale: filter, transform, aggregate"
+            },
+            {
+              "name": "LogScale Basics Part I",
+              "type": "url",
+              "url": "https://www.reddit.com/r/crowdstrike/comments/11zojds/20230323_cool_query_friday_logscale_the_basics/",
+              "description": "Serie Cool Query Friday: introducción a LogScale para hunting"
+            },
+            {
+              "name": "Cool Query Friday (collection)",
+              "type": "url",
+              "url": "https://www.reddit.com/r/crowdstrike/collection/8016c539-c284-442c-9726-6bc05053d7a9/",
+              "description": "Colección Reddit de queries LogScale/Falcon para threat hunting"
+            },
+            {
+              "name": "Splunk CrowdStrike Queries (GitHub)",
+              "type": "url",
+              "url": "https://github.com/NorthfieldCreative/splunk-crowdstrike-event-queries",
+              "description": "Queries Splunk para eventos de CrowdStrike Falcon"
+            },
+            {
+              "name": "CrowdStrike-CQL-Hunting-Leads",
+              "type": "url",
+              "url": "https://github.com/mguideit/CrowdStrike-CQL-Hunting-Leads",
+              "description": "Leads de hunting documentados en CQL para CrowdStrike"
+            },
+            {
+              "name": "CQL Hub",
+              "type": "url",
+              "url": "https://cql-hub.com/",
+              "description": "Repositorio de queries CQL para CrowdStrike Falcon / LogScale"
+            }
+          ]
+        },
+        {
+          "name": "KQL / Microsoft Defender",
+          "type": "folder",
+          "children": [
+            {
+              "name": "KQLsearch.com",
+              "type": "url",
+              "url": "https://kqlsearch.com",
+              "description": "Buscador de queries KQL para Microsoft Sentinel y Defender"
+            },
+            {
+              "name": "BertJanP Hunting Queries (F)",
+              "type": "url",
+              "url": "https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules",
+              "description": "Repositorio de hunting queries y reglas de detección KQL para MDE/Sentinel"
+            },
+            {
+              "name": "FalconForce FalconFriday (F)",
+              "type": "url",
+              "url": "https://github.com/FalconForceTeam/FalconFriday",
+              "description": "Serie semanal de hunting queries KQL avanzadas de FalconForce"
+            },
+            {
+              "name": "XDR Story Parser",
+              "type": "url",
+              "url": "https://f-bader.github.io/XDRStoryParser/",
+              "description": "Herramienta para parsear y analizar investigaciones en Microsoft Defender XDR"
+            },
+            {
+              "name": "cyb3rmik3/KQL-threat-hunting-queries (F)",
+              "type": "url",
+              "url": "https://github.com/cyb3rmik3/KQL-threat-hunting-queries",
+              "description": "Queries KQL para Sentinel y XDR con buen nivel de detalle técnico"
+            },
+            {
+              "name": "KQL Security Sources 2024",
+              "type": "url",
+              "url": "https://kqlquery.com/posts/kql-sources-2024-update/",
+              "description": "Mapa del ecosistema KQL de seguridad: repos, blogs y referencias clave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Network Analysis",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Packet Analysis",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Wireshark (T/F)",
+              "type": "url",
+              "url": "https://www.wireshark.org/",
+              "description": "Captura y análisis de paquetes de red, estándar de la industria"
+            },
+            {
+              "name": "NetworkMiner (T)",
+              "type": "url",
+              "url": "https://www.netresec.com/?page=NetworkMiner",
+              "description": "Análisis forense pasivo de red: extrae ficheros, credenciales, metadatos"
+            },
+            {
+              "name": "Zeek (T/F)",
+              "type": "url",
+              "url": "https://zeek.org/",
+              "description": "Framework de análisis de red para generación de logs estructurados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Endpoint Analysis",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Memory & Forensics",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Volatility Foundation (T/F)",
+              "type": "url",
+              "url": "https://volatilityfoundation.org/",
+              "description": "Framework líder open source de análisis forense de memoria RAM"
+            },
+            {
+              "name": "Rekall (T/F)",
+              "type": "url",
+              "url": "https://github.com/google/rekall",
+              "description": "Framework de forensia de memoria de Google (archivado, pero funcional)"
+            },
+            {
+              "name": "Autopsy (T/F)",
+              "type": "url",
+              "url": "https://www.autopsy.com/download/",
+              "description": "Suite de análisis forense digital de disco, open source"
+            },
+            {
+              "name": "FTK Imager (T)",
+              "type": "url",
+              "url": "https://accessdata.com/products-services/forensic-toolkit-ftk/ftkimager",
+              "description": "Adquisición de imágenes forenses de disco y memoria"
+            },
+            {
+              "name": "SIFT Workstation (T/F)",
+              "type": "url",
+              "url": "https://digital-forensics.sans.org/community/downloads",
+              "description": "Distribución Linux forense de SANS con herramientas preinstaladas"
+            },
+            {
+              "name": "Eric Zimmerman's Tools (T/F)",
+              "type": "url",
+              "url": "https://ericzimmerman.github.io/#!index.md",
+              "description": "Suite completa de herramientas forenses Windows: Registry, MFT, Prefetch, etc."
+            },
+            {
+              "name": "PECmd (T/F)",
+              "type": "url",
+              "url": "https://www.sans.org/tools/pecmd/",
+              "description": "Análisis de ficheros Prefetch de Windows (parte suite Zimmerman)"
+            },
+            {
+              "name": "JumpList Explorer (T/F)",
+              "type": "url",
+              "url": "https://www.sans.org/tools/jumplist-explorer/",
+              "description": "Análisis de JumpLists de Windows para reconstruir actividad de usuario"
+            },
+            {
+              "name": "Timeline Explorer (T/F)",
+              "type": "url",
+              "url": "https://www.sans.org/tools/timeline-explorer/",
+              "description": "Visualización y análisis de líneas de tiempo forenses (parte suite Zimmerman)"
+            }
+          ]
+        },
+        {
+          "name": "Process Analysis",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Sysinternals Suite (T)",
+              "type": "url",
+              "url": "https://learn.microsoft.com/en-us/sysinternals/",
+              "description": "Suite oficial Microsoft de utilidades avanzadas para Windows"
+            },
+            {
+              "name": "Process Hacker (T/F)",
+              "type": "url",
+              "url": "https://processhacker.sourceforge.io/",
+              "description": "Inspección avanzada de procesos, threads, memoria y handles"
+            },
+            {
+              "name": "Process Monitor (T)",
+              "type": "url",
+              "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/procmon",
+              "description": "Monitor en tiempo real de actividad de ficheros, registro y red (Sysinternals)"
+            },
+            {
+              "name": "hollows_hunter (T/F)",
+              "type": "url",
+              "url": "https://github.com/hasherezade/hollows_hunter",
+              "description": "Detección de process hollowing e inyección de PE en memoria"
+            }
+          ]
+        },
+        {
+          "name": "EDR / Live Response",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Velociraptor (T/F)",
+              "type": "url",
+              "url": "https://docs.velociraptor.app/",
+              "description": "Visibilidad de endpoints y forensia viva a escala"
+            },
+            {
+              "name": "OSQuery (T/F)",
+              "type": "url",
+              "url": "https://osquery.io/",
+              "description": "Instrumentación del sistema operativo mediante SQL"
+            },
+            {
+              "name": "GRR Rapid Response (T/F)",
+              "type": "url",
+              "url": "https://github.com/google/grr",
+              "description": "Framework de forensia remota en vivo de Google"
+            },
+            {
+              "name": "MDE DFIR Resources",
+              "type": "url",
+              "url": "https://github.com/cyb3rmik3/MDE-DFIR-Resources",
+              "description": "Recursos DFIR específicos para Microsoft Defender for Endpoint"
+            },
+            {
+              "name": "osquery-attck (F)",
+              "type": "url",
+              "url": "https://github.com/teoseller/osquery-attck",
+              "description": "Queries SQL osquery mapeadas a ATT&CK para Windows, Linux y macOS"
+            },
+            {
+              "name": "osquery-defense-kit (F)",
+              "type": "url",
+              "url": "https://github.com/chainguard-dev/osquery-defense-kit",
+              "description": "Query packs de osquery listos para producción, organizados por táctica"
+            }
+          ]
+        },
+        {
+          "name": "Linux Hunting",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Falco (T/F)",
+              "type": "url",
+              "url": "https://falco.org/",
+              "description": "Runtime security cloud-native con eBPF, estándar en entornos Kubernetes"
+            },
+            {
+              "name": "Tetragon / Cilium (T/F)",
+              "type": "url",
+              "url": "https://github.com/cilium/tetragon",
+              "description": "eBPF security observability: captura syscalls y eventos a nivel kernel"
+            },
+            {
+              "name": "kunai-project/kunai (T/F)",
+              "type": "url",
+              "url": "https://github.com/kunai-project/kunai",
+              "description": "Hunting Linux con eBPF y correlación de eventos en userland"
+            },
+            {
+              "name": "Linux Persistence Hunting (pberba)",
+              "type": "url",
+              "url": "https://pberba.github.io/security/2021/11/22/linux-threat-hunting-for-persistence-sysmon-auditd-webshell/",
+              "description": "Referencia técnica gratuita más completa sobre persistencia en Linux con Sysmon/auditd"
+            }
+          ]
+        },
+        {
+          "name": "Active Directory / Identity",
+          "type": "folder",
+          "children": [
+            {
+              "name": "AD Attack-Defense (F)",
+              "type": "url",
+              "url": "https://github.com/infosecn1nja/AD-Attack-Defense",
+              "description": "Ataques y defensas AD modernos: lo que buscar en un hunt de identidad"
+            },
+            {
+              "name": "DanielpFR/MDI (F)",
+              "type": "url",
+              "url": "https://github.com/DanielpFR/MDI",
+              "description": "Queries para Microsoft Defender for Identity: Kerberoasting, DCSync, PtH"
+            },
+            {
+              "name": "Zeek Kerberos Haters Guide",
+              "type": "url",
+              "url": "https://github.com/nturley3/zeek-kerberos-haters-guide",
+              "description": "Hunting Kerberos con Zeek: SPNs, rc4-hmac, Kerberoasting"
+            }
+          ]
+        },
+        {
+          "name": "Credential & Hash Cracking",
+          "type": "folder",
+          "children": [
+            {
+              "name": "CrackStation",
+              "type": "url",
+              "url": "https://crackstation.net/",
+              "description": "Lookup de hashes en diccionarios precalculados (MD5, SHA1, SHA256...)"
+            },
+            {
+              "name": "hashes.com",
+              "type": "url",
+              "url": "https://hashes.com/en/decrypt/hash",
+              "description": "Decrypt online de hashes MD5, SHA1, SHA256, bcrypt y otros"
+            },
+            {
+              "name": "Hashkiller.io",
+              "type": "url",
+              "url": "https://hashkiller.io/listmanager",
+              "description": "Lookup y cracking online de hashes con base de datos masiva"
+            },
+            {
+              "name": "hashcat (T/F)",
+              "type": "url",
+              "url": "https://hashcat.net/hashcat/",
+              "description": "Herramienta de cracking de hashes por GPU más rápida (NTLM, bcrypt, etc.)"
+            },
+            {
+              "name": "John the Ripper (T/F)",
+              "type": "url",
+              "url": "https://www.openwall.com/john/",
+              "description": "Herramienta clásica open source de cracking de contraseñas"
+            },
+            {
+              "name": "Md5decrypt.net",
+              "type": "url",
+              "url": "https://md5decrypt.net/en/",
+              "description": "Decrypt y encrypt online de hashes MD5 y SHA"
+            },
+            {
+              "name": "Rainbowtables.it64.com",
+              "type": "url",
+              "url": "http://rainbowtables.it64.com/",
+              "description": "Lookup de hashes mediante tablas rainbow precalculadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pivoting & Recon",
+      "type": "folder",
+      "children": [
+        {
+          "name": "IP & Domain",
+          "type": "folder",
+          "children": [
+            {
+              "name": "URLScan.io",
+              "type": "url",
+              "url": "https://urlscan.io/",
+              "description": "Escáner de sitios web: captura DOM, peticiones, capturas de pantalla"
+            },
+            {
+              "name": "IPinfo.io",
+              "type": "url",
+              "url": "https://ipinfo.io/",
+              "description": "Geolocalización de IP, ASN y datos de propiedad"
+            },
+            {
+              "name": "BGPView",
+              "type": "url",
+              "url": "https://bgpview.io/",
+              "description": "Consultas de routing BGP, ASN y prefijos IP"
+            },
+            {
+              "name": "DNSDumpster",
+              "type": "url",
+              "url": "https://dnsdumpster.com/",
+              "description": "Reconocimiento DNS y mapa de infraestructura de dominios"
+            },
+            {
+              "name": "ViewDNS.info",
+              "type": "url",
+              "url": "https://viewdns.info/",
+              "description": "Múltiples herramientas DNS/IP: reverse IP, Whois, port scan, etc."
+            },
+            {
+              "name": "Web-check.xyz",
+              "type": "url",
+              "url": "https://web-check.xyz/",
+              "description": "Análisis completo de sitios web: headers, WHOIS, tech stack, DNS"
+            },
+            {
+              "name": "Domaintools Research",
+              "type": "url",
+              "url": "https://research.domaintools.com/",
+              "description": "DNS pasivo histórico y análisis de infraestructura de dominios"
+            },
+            {
+              "name": "Robtex",
+              "type": "url",
+              "url": "https://www.robtex.com/",
+              "description": "Análisis de DNS, IPs y ASNs con visualización de grafos de relaciones"
+            },
+            {
+              "name": "Zone Transfer Test",
+              "type": "url",
+              "url": "https://hackertarget.com/zone-transfer/",
+              "description": "Test de transferencia de zona DNS (AXFR) online"
+            },
+            {
+              "name": "SpiderFoot HX",
+              "type": "url",
+              "url": "https://login.hx.spiderfoot.net/",
+              "description": "Automatización de OSINT: agrega múltiples fuentes en un grafo"
+            },
+            {
+              "name": "Hunter.io",
+              "type": "url",
+              "url": "https://hunter.io/",
+              "description": "Búsqueda de emails corporativos por dominio para OSINT"
+            },
+            {
+              "name": "crt.sh",
+              "type": "url",
+              "url": "https://crt.sh/",
+              "description": "Búsqueda en logs de transparencia de certificados TLS — subdomain discovery y pivoting"
+            },
+            {
+              "name": "Maltego (R)",
+              "type": "url",
+              "url": "https://www.maltego.com/",
+              "description": "Plataforma de pivoting visual OSINT/CTI — referencia clásica, requiere instalación y licencia"
+            }
+          ]
+        },
+        {
+          "name": "Attack Surface Intel",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Shodan",
+              "type": "url",
+              "url": "https://www.shodan.io/",
+              "description": "Motor de búsqueda de dispositivos conectados a Internet"
+            },
+            {
+              "name": "Shodan Internetdb",
+              "type": "url",
+              "url": "https://internetdb.shodan.io/",
+              "description": "Enriquecimiento rápido de IPs: puertos, vulnerabilidades, hostnames"
+            },
+            {
+              "name": "Shodan Malware Hunter",
+              "type": "url",
+              "url": "https://malware-hunter.shodan.io/",
+              "description": "Busca servidores C2 activos en Internet por fingerprints de servicio"
+            },
+            {
+              "name": "Censys",
+              "type": "url",
+              "url": "https://censys.com/",
+              "description": "Datos de escaneo masivo de Internet para hosts y certificados"
+            },
+            {
+              "name": "Greynoise",
+              "type": "url",
+              "url": "https://www.greynoise.io/",
+              "description": "Distingue ataques dirigidos del ruido de Internet (escaneos masivos)"
+            },
+            {
+              "name": "RiskIQ / PassiveTotal",
+              "type": "url",
+              "url": "https://community.riskiq.com/",
+              "description": "DNS pasivo e infraestructura de internet: historial de dominios e IPs"
+            },
+            {
+              "name": "hunt.io",
+              "type": "url",
+              "url": "https://hunt.io/",
+              "description": "Plataforma de C2 tracking con comunidad Slack activa"
+            },
+            {
+              "name": "SSL Server Test (Qualys)",
+              "type": "url",
+              "url": "https://www.ssllabs.com/ssltest/index.html",
+              "description": "Análisis de configuración SSL/TLS de servidores con scoring"
+            }
+          ]
+        },
+        {
+          "name": "Breach & Leak Intelligence",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Intelligence X",
+              "type": "url",
+              "url": "https://intelx.io/",
+              "description": "Motor de búsqueda CTI: breaches, pastes, darkweb, documentos — el más completo para profesionales"
+            },
+            {
+              "name": "SpyCloud",
+              "type": "url",
+              "url": "https://spycloud.com/",
+              "description": "Credenciales y datos recapturados de logs de infostealers y malware activo"
+            },
+            {
+              "name": "Hudson Rock (Cavalier)",
+              "type": "url",
+              "url": "https://www.hudsonrock.com/threat-intelligence-cybercrime-tools",
+              "description": "Búsqueda en logs de infostealers — muy usado en CTI para compromiso de identidades"
+            },
+            {
+              "name": "Flare",
+              "type": "url",
+              "url": "https://flare.io/",
+              "description": "Threat exposure management: darkweb, paste sites, foros de cibercrimen"
+            },
+            {
+              "name": "Dehashed",
+              "type": "url",
+              "url": "https://dehashed.com/",
+              "description": "Búsqueda en bases de datos de credenciales y datos filtrados"
+            },
+            {
+              "name": "Leak-Lookup",
+              "type": "url",
+              "url": "https://leak-lookup.com/",
+              "description": "Búsqueda de emails, usuarios y contraseñas en leaks indexados"
+            },
+            {
+              "name": "Have I Been Pwned",
+              "type": "url",
+              "url": "https://haveibeenpwned.com/",
+              "description": "Comprobación de emails y dominios en bases de datos de brechas conocidas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Malware Analysis",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Static Analysis",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Ghidra (T/F)",
+              "type": "url",
+              "url": "https://ghidra-sre.org/",
+              "description": "Suite de ingeniería inversa open source de la NSA"
+            },
+            {
+              "name": "Cutter (T/F)",
+              "type": "url",
+              "url": "https://cutter.re/",
+              "description": "GUI libre para radare2, análisis de binarios y desensamblado"
+            },
+            {
+              "name": "CAPA (T/F)",
+              "type": "url",
+              "url": "https://github.com/mandiant/capa/releases",
+              "description": "Identifica capacidades de malware analizando el binario estáticamente (Mandiant)"
+            },
+            {
+              "name": "PEStudio (T)",
+              "type": "url",
+              "url": "https://www.winitor.com/",
+              "description": "Análisis estático de ficheros PE sin ejecutarlos"
+            },
+            {
+              "name": "Detect-It-Easy (T/F)",
+              "type": "url",
+              "url": "https://github.com/horsicq/Detect-It-Easy",
+              "description": "Detección de tipo de fichero, packer y compilador en binarios"
+            },
+            {
+              "name": "FLARE-VM (T/F)",
+              "type": "url",
+              "url": "https://github.com/mandiant/flare-vm",
+              "description": "Entorno VM de análisis de malware de Mandiant para Windows"
+            },
+            {
+              "name": "CAPA Rules (T/F)",
+              "type": "url",
+              "url": "https://github.com/mandiant/capa",
+              "description": "Reglas CAPA para detección de capacidades en binarios maliciosos"
+            },
+            {
+              "name": "bstrings (T/F)",
+              "type": "url",
+              "url": "https://www.sans.org/tools/bstrings/",
+              "description": "Extractor avanzado de strings de binarios (SANS/Eric Zimmerman)"
+            },
+            {
+              "name": "OfficeMalScanner (T)",
+              "type": "url",
+              "url": "https://www.aldeid.com/wiki/OfficeMalScanner/OfficeMalScanner",
+              "description": "Análisis de documentos Office maliciosos: macros y exploits embebidos"
+            },
+            {
+              "name": "Resource Hacker (T)",
+              "type": "url",
+              "url": "https://angusj.com/resourcehacker/",
+              "description": "Editor/visor de recursos de ejecutables PE (iconos, strings, diálogos)"
+            },
+            {
+              "name": "BinText (T)",
+              "type": "url",
+              "url": "https://www.aldeid.com/wiki/BinText",
+              "description": "Extractor de strings de binarios, útil en análisis estático inicial"
+            }
+          ]
+        },
+        {
+          "name": "Sandboxes",
+          "type": "folder",
+          "children": [
+            {
+              "name": "ANY.RUN",
+              "type": "url",
+              "url": "https://app.any.run/",
+              "description": "Sandbox interactivo online para análisis dinámico de malware"
+            },
+            {
+              "name": "Hybrid Analysis",
+              "type": "url",
+              "url": "https://www.hybrid-analysis.com/",
+              "description": "Análisis gratuito de malware con CrowdStrike Falcon Sandbox"
+            },
+            {
+              "name": "Intezer Analyze",
+              "type": "url",
+              "url": "https://analyze.intezer.com/",
+              "description": "Análisis de código genético: identifica familias y reutilización de código"
+            },
+            {
+              "name": "Joe Sandbox",
+              "type": "url",
+              "url": "https://www.joesandbox.com/#windows",
+              "description": "Análisis profundo de malware con scoring de comportamiento"
+            },
+            {
+              "name": "Triage (Hatching)",
+              "type": "url",
+              "url": "https://tria.ge/login",
+              "description": "Sandbox de alto volumen para análisis masivo de muestras"
+            }
+          ]
+        },
+        {
+          "name": "Sample Repositories",
+          "type": "folder",
+          "children": [
+            {
+              "name": "MalwareBazaar",
+              "type": "url",
+              "url": "https://bazaar.abuse.ch/",
+              "description": "Plataforma de subida y descarga de muestras de malware"
+            },
+            {
+              "name": "VirusShare (R)",
+              "type": "url",
+              "url": "https://virusshare.com/",
+              "description": "Repositorio de muestras de malware para investigadores (registro requerido)"
+            },
+            {
+              "name": "theZoo (T/F)",
+              "type": "url",
+              "url": "https://github.com/ytisf/theZoo",
+              "description": "Repositorio de malware real para análisis controlado (manejar con cuidado)"
+            }
+          ]
+        },
+        {
+          "name": "Hash Lookup",
+          "type": "folder",
+          "children": [
+            {
+              "name": "MalShare",
+              "type": "url",
+              "url": "https://malshare.com/",
+              "description": "Repositorio de malware con búsqueda por hash"
+            },
+            {
+              "name": "Hasher (SANS)",
+              "type": "url",
+              "url": "https://www.sans.org/tools/hasher/",
+              "description": "Cálculo de hashes de ficheros (MD5, SHA1, SHA256) — utilidad SANS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vulnerability Research",
+      "type": "folder",
+      "children": [
+        {
+          "name": "CVE / NVD",
+          "type": "folder",
+          "children": [
+            {
+              "name": "NVD - NIST",
+              "type": "url",
+              "url": "https://nvd.nist.gov/",
+              "description": "National Vulnerability Database — fuente autoritativa de datos CVE con CVSS"
+            },
+            {
+              "name": "CVEdetails",
+              "type": "url",
+              "url": "https://www.cvedetails.com/",
+              "description": "Búsqueda de CVEs con puntuaciones CVSS y links a exploits"
+            },
+            {
+              "name": "Vulners",
+              "type": "url",
+              "url": "https://vulners.com/",
+              "description": "Motor de búsqueda de inteligencia de seguridad y vulnerabilidades"
+            }
+          ]
+        },
+        {
+          "name": "Exploits",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Exploit-DB",
+              "type": "url",
+              "url": "https://www.exploit-db.com/",
+              "description": "Archivo de exploits de Offensive Security con búsqueda por CVE/plataforma"
+            },
+            {
+              "name": "Packet Storm",
+              "type": "url",
+              "url": "https://packetstormsecurity.com/",
+              "description": "Archivo de advisories, exploits y herramientas de seguridad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tools & Platforms",
+      "type": "folder",
+      "children": [
+        {
+          "name": "SIEM / SOAR",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Elastic SIEM (F)",
+              "type": "url",
+              "url": "https://www.elastic.co/security",
+              "description": "SIEM gratuito construido sobre el Elastic Stack"
+            },
+            {
+              "name": "Wazuh (T/F)",
+              "type": "url",
+              "url": "https://wazuh.com/",
+              "description": "XDR y SIEM open source con FIM y detección de amenazas"
+            },
+            {
+              "name": "Graylog (F)",
+              "type": "url",
+              "url": "https://graylog.org/",
+              "description": "Gestión y análisis de logs open source"
+            },
+            {
+              "name": "TheHive (F)",
+              "type": "url",
+              "url": "https://thehive-project.org/",
+              "description": "Plataforma open source escalable de respuesta a incidentes"
+            },
+            {
+              "name": "Cortex - TheHive (F)",
+              "type": "url",
+              "url": "https://github.com/TheHive-Project/Cortex",
+              "description": "Motor de análisis de observables y respuesta activa para TheHive"
+            },
+            {
+              "name": "Shuffle Automation (F)",
+              "type": "url",
+              "url": "https://shuffler.io/",
+              "description": "SOAR open source con automatización de flujos de trabajo"
+            },
+            {
+              "name": "HELK (T/F)",
+              "type": "url",
+              "url": "https://github.com/Cyb3rWard0g/HELK",
+              "description": "Hunting ELK Stack: Elasticsearch, Logstash, Kafka, Jupyter para hunting"
+            },
+            {
+              "name": "Timesketch (T/F)",
+              "type": "url",
+              "url": "https://timesketch.org/",
+              "description": "Análisis colaborativo de líneas de tiempo forenses"
+            }
+          ]
+        },
+        {
+          "name": "Attacker Tradecraft",
+          "type": "folder",
+          "children": [
+            {
+              "name": "LOLBAS",
+              "type": "url",
+              "url": "https://lolbas-project.github.io/#",
+              "description": "Living Off the Land Binaries And Scripts Windows — referencia de técnicas LotL"
+            },
+            {
+              "name": "GTFOBins",
+              "type": "url",
+              "url": "https://gtfobins.github.io/#",
+              "description": "Técnicas de bypass y LotL con binarios Unix/Linux"
+            },
+            {
+              "name": "Hijack Libs",
+              "type": "url",
+              "url": "https://hijacklibs.net/",
+              "description": "Rutas de DLL hijacking en Windows para detección de persistencia"
+            },
+            {
+              "name": "xCyclopedia",
+              "type": "url",
+              "url": "https://strontic.github.io/xcyclopedia/",
+              "description": "Enciclopedia de ejecutables, scripts y bibliotecas del sistema Windows"
+            },
+            {
+              "name": "Hunting Keywords",
+              "type": "url",
+              "url": "https://mthcht.github.io/ThreatHunting-Keywords/",
+              "description": "Lista de keywords para hunting en logs: comandos sospechosos, herramientas de ataque"
+            },
+            {
+              "name": "Hunts (Google Sheets)",
+              "type": "url",
+              "url": "https://docs.google.com/spreadsheets/d/1-10Y0xTO3QmuF90QHeyYXpWpXnEwj405q9hhBd4RK_I/edit#gid=0",
+              "description": "Hoja de cálculo comunitaria con hunts documentadas y técnicas de búsqueda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Training & Learning",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Labs & Practice",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Blue Team Labs Online",
+              "type": "url",
+              "url": "https://blueteamlabs.online/",
+              "description": "Retos de seguridad defensiva e investigaciones interactivas"
+            },
+            {
+              "name": "CyberDefenders",
+              "type": "url",
+              "url": "https://cyberdefenders.org/",
+              "description": "CTF de Blue Team con ficheros PCAP y logs reales"
+            },
+            {
+              "name": "Boss of the SOC (Splunk)",
+              "type": "url",
+              "url": "https://bots.splunk.com/",
+              "description": "Dataset de reto SOC de Splunk para práctica de análisis"
+            },
+            {
+              "name": "LetsDefend",
+              "type": "url",
+              "url": "https://letsdefend.io/",
+              "description": "Plataforma de simulación de analista SOC con alertas reales"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "type": "folder",
+          "children": [
+            {
+              "name": "OTRF/Security-Datasets (F)",
+              "type": "url",
+              "url": "https://github.com/OTRF/Security-Datasets",
+              "description": "Datasets de eventos etiquetados por técnica ATT&CK — mejor recurso para practicar sin lab"
+            },
+            {
+              "name": "EVTX-to-MITRE-Attack (F)",
+              "type": "url",
+              "url": "https://github.com/mdecrevoisier/EVTX-to-MITRE-Attack",
+              "description": "270+ muestras EVTX mapeadas a ATT&CK para análisis de logs Windows"
+            },
+            {
+              "name": "DetectionLabELK (F)",
+              "type": "url",
+              "url": "https://github.com/cyberdefenders/DetectionLabELK",
+              "description": "Lab completo dominio Windows + ELK, fork activo de DetectionLab"
+            },
+            {
+              "name": "OTRF/ThreatHunter-Playbook (F)",
+              "type": "url",
+              "url": "https://github.com/OTRF/ThreatHunter-Playbook",
+              "description": "Notebooks ejecutables con hipótesis de hunting, analítica y dataset incluido"
+            }
+          ]
+        },
+        {
+          "name": "Communities",
+          "type": "folder",
+          "children": [
+            {
+              "name": "ThreatHunting.net",
+              "type": "url",
+              "url": "https://www.threathunting.net/",
+              "description": "Blog y hub comunitario de recursos para threat hunters"
+            },
+            {
+              "name": "r/netsec",
+              "type": "url",
+              "url": "https://www.reddit.com/r/netsec/",
+              "description": "Noticias y discusión técnica de seguridad informática en Reddit"
+            },
+            {
+              "name": "Florian Roth Blog",
+              "type": "url",
+              "url": "https://cyb3rops.medium.com/",
+              "description": "Detection engineering y threat hunting por el creador de Sigma"
+            },
+            {
+              "name": "Threat Hunter Community Discord",
+              "type": "url",
+              "url": "https://discord.com/invite/threathunter",
+              "description": "Discord de threat hunters con ~29k miembros — el más activo de la comunidad"
+            },
+            {
+              "name": "Datadog Security Labs",
+              "type": "url",
+              "url": "https://securitylabs.datadoghq.com/",
+              "description": "Research de alta calidad en cloud hunting y seguridad cloud-native"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
