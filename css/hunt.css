@@ -1,33 +1,33 @@
 /* ================================================================
    HUNTFRAMEWORK — CSS
-   Tema 1 (default): HuntKB dark — teal, fondo #111318
-   Tema 2: body.light-Mode  — blanco, negro, teal HuntKB
+   Tema 1 (default): Hinterlands dark — monocromático, escala de grises
+   Tema 2: body[data-theme="light"] — Bliss, gris cálido con acento teal
    [REFERENCIA] body.matrix-Mode — verde matrix (desactivado)
    Fuente: Hack (cdn.jsdelivr.net)
    ================================================================ */
 
-/* ---- TEMA DEFAULT: HuntKB (teal) ---- */
+/* ---- TEMA DEFAULT: Hinterlands (monocromático) ---- */
 :root {
-  --bg-primary:        #111318;
-  --bg-secondary:      #1a1d24;
-  --bg-legend:         #1a1d24f0;
-  --text-primary:      #e2e4e9;
-  --text-secondary:    #4ecdc4;
-  --text-muted:        #b0b4c0;
-  --text-dim:          #606470;
-  --node-fill:         #111318;
-  --node-stroke:       #4ecdc4;
-  --node-collapsed:    #2e8b85;
-  --link-stroke:       #2e3240;
-  --border-color:      #2e3240;
-  --header-rule:       #4ecdc4;
-  --button-bg:         #1a1d24;
-  --button-border:     #4ecdc4;
-  --button-text:       #4ecdc4;
-  --button-hover-bg:   #4ecdc4;
-  --button-hover-text: #111318;
-  --glow-accent:       0 0 8px #4ecdc4, 0 0 20px rgba(78,205,196,0.3);
-  --glow-secondary:    0 0 6px rgba(78,205,196,0.4);
+  --bg-primary:        #222222;
+  --bg-secondary:      #2a2a2a;
+  --bg-legend:         #2a2a2af0;
+  --text-primary:      #ffffff;
+  --text-secondary:    #a0a0a0;
+  --text-muted:        #b9b9b9;
+  --text-dim:          #686868;
+  --node-fill:         #222222;
+  --node-stroke:       #a0a0a0;
+  --node-collapsed:    #686868;
+  --link-stroke:       #383838;
+  --border-color:      #383838;
+  --header-rule:       #a0a0a0;
+  --button-bg:         #222222;
+  --button-border:     #a0a0a0;
+  --button-text:       #686868;
+  --button-hover-bg:   #a0a0a0;
+  --button-hover-text: #222222;
+  --glow-accent:       none;
+  --glow-secondary:    none;
   --font-mono:         'Hack', 'Courier New', 'Lucida Console', monospace;
 }
 
@@ -57,25 +57,25 @@ body.matrix-Mode {
 }
 */
 
-/* ---- TEMA 2: Light — blanco, negro, teal HuntKB ---- */
-body.light-Mode {
-  --bg-primary:        #ffffff;
-  --bg-secondary:      #f4f5f7;
-  --bg-legend:         #f4f5f7f5;
-  --text-primary:      #343131;
-  --text-secondary:    #2e8b85;
-  --text-muted:        #343131;
-  --text-dim:          #8a8f9e;
-  --node-fill:         #ffffff;
-  --node-stroke:       #2e8b85;
-  --node-collapsed:    #1a6b66;
-  --link-stroke:       #9ba3b8;
-  --border-color:      #d0d3dc;
-  --header-rule:       #2e8b85;
-  --button-bg:         #ffffff;
-  --button-border:     #2e8b85;
-  --button-text:       #2e8b85;
-  --button-hover-bg:   #2e8b85;
+/* ---- TEMA 2: Light — Bliss (gris cálido, acento teal) ---- */
+body[data-theme="light"] {
+  --bg-primary:        #cccccc;
+  --bg-secondary:      #b8b8b8;
+  --bg-legend:         #b8b8b8f0;
+  --text-primary:      #333333;
+  --text-secondary:    #218080;
+  --text-muted:        #474747;
+  --text-dim:          #888888;
+  --node-fill:         #cccccc;
+  --node-stroke:       #218080;
+  --node-collapsed:    #218080;
+  --link-stroke:       #a0a0a0;
+  --border-color:      #a0a0a0;
+  --header-rule:       #218080;
+  --button-bg:         #cccccc;
+  --button-border:     #218080;
+  --button-text:       #666666;
+  --button-hover-bg:   #218080;
   --button-hover-text: #ffffff;
   --glow-accent:       none;
   --glow-secondary:    none;
@@ -156,7 +156,7 @@ body.matrix-Mode {
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-body.light-Mode .header-rule {
+body[data-theme="light"] .header-rule {
   box-shadow: none;
   opacity: 0.6;
 }
@@ -315,7 +315,7 @@ body.light-Mode .header-rule {
   filter: drop-shadow(0 0 3px var(--node-stroke));
 }
 
-body.light-Mode .node circle {
+body[data-theme="light"] .node circle {
   filter: none;
 }
 
@@ -326,7 +326,7 @@ body.light-Mode .node circle {
   filter: drop-shadow(0 0 5px var(--node-collapsed));
 }
 
-body.light-Mode .node circle.collapsed {
+body[data-theme="light"] .node circle.collapsed {
   filter: none;
 }
 
@@ -348,8 +348,8 @@ body.light-Mode .node circle.collapsed {
   filter: drop-shadow(0 0 4px var(--text-secondary));
 }
 
-body.light-Mode .node:hover > text,
-body.light-Mode .node:hover a text {
+body[data-theme="light"] .node:hover > text,
+body[data-theme="light"] .node:hover a text {
   filter: none;
 }
 

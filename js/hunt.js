@@ -203,21 +203,34 @@ function toggle(d) {
 }
 
 // ---- TOGGLE TEMAS ----
-// HuntKB dark (default) ↔ Light
+// Hinterlands dark (default) ↔ Bliss light
 // Icono sol  = modo oscuro activo  → click va a claro
 // Icono luna = modo claro activo   → click va a oscuro
-var ICON_SUN = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><line x1="8" y1="1" x2="8" y2="3"/><line x1="8" y1="13" x2="8" y2="15"/><line x1="1" y1="8" x2="3" y2="8"/><line x1="13" y1="8" x2="15" y2="8"/><line x1="3.34" y1="3.34" x2="4.76" y2="4.76"/><line x1="11.24" y1="11.24" x2="12.66" y2="12.66"/><line x1="12.66" y1="3.34" x2="11.24" y2="4.76"/><line x1="4.76" y1="11.24" x2="3.34" y2="12.66"/></svg>';
+var ICON_SUN  = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><line x1="8" y1="1" x2="8" y2="3"/><line x1="8" y1="13" x2="8" y2="15"/><line x1="1" y1="8" x2="3" y2="8"/><line x1="13" y1="8" x2="15" y2="8"/><line x1="3.34" y1="3.34" x2="4.76" y2="4.76"/><line x1="11.24" y1="11.24" x2="12.66" y2="12.66"/><line x1="12.66" y1="3.34" x2="11.24" y2="4.76"/><line x1="4.76" y1="11.24" x2="3.34" y2="12.66"/></svg>';
 var ICON_MOON = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 11A6 6 0 0 1 5 3a5 5 0 1 0 8 8z"/></svg>';
 
-function goHack() {
-  var body = document.body;
-  var btn  = document.getElementById('theme-toggle');
+// Aplicar tema guardado al arrancar
+(function() {
+  var saved = localStorage.getItem('huntframework-theme');
+  var btn   = document.getElementById('theme-toggle');
+  if (saved === 'light') {
+    document.body.setAttribute('data-theme', 'light');
+    if (btn) btn.innerHTML = ICON_MOON;
+  }
+})();
 
-  if (body.classList.contains('light-Mode')) {
-    body.classList.remove('light-Mode');
+function goHack() {
+  var body    = document.body;
+  var btn     = document.getElementById('theme-toggle');
+  var isLight = body.getAttribute('data-theme') === 'light';
+
+  if (isLight) {
+    body.removeAttribute('data-theme');
+    localStorage.setItem('huntframework-theme', 'dark');
     btn.innerHTML = ICON_SUN;
   } else {
-    body.classList.add('light-Mode');
+    body.setAttribute('data-theme', 'light');
+    localStorage.setItem('huntframework-theme', 'light');
     btn.innerHTML = ICON_MOON;
   }
 }
