@@ -381,6 +381,12 @@
               "type": "url",
               "url": "https://threatintelligence.akamai.com/index.html",
               "description": "Threat intelligence de segmentación y movimiento lateral de Akamai"
+            },
+            {
+              "name": "mthcht DYNDNS list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/tree/main/Lists/DYNDNS",
+              "description": "Listas de proveedores y dominios DYNDNS usados en infraestructura C2 y malware"
             }
           ]
         },
@@ -633,6 +639,12 @@
               "type": "url",
               "url": "https://dmarcian.com/",
               "description": "Análisis y visualización de registros DMARC/SPF/DKIM"
+            },
+            {
+              "name": "mthcht Phishing lists (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/tree/main/Lists/Phishing",
+              "description": "Listas de dominios, IPs y patrones de phishing activos con actualizaciones automáticas"
             }
           ]
         },
@@ -765,6 +777,12 @@
               "type": "url",
               "url": "https://github.com/sans-blue-team/DeepBlueCLI",
               "description": "Análisis de Windows Event Logs para detección de ataques (SANS Blue Team)"
+            },
+            {
+              "name": "mthcht Windows EventIDs list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/tree/main/Lists/wineventlogs/EventIDs",
+              "description": "Referencia curada de Event IDs de Windows relevantes para hunting y detección"
             }
           ]
         },
@@ -1023,6 +1041,18 @@
               "type": "url",
               "url": "https://zeek.org/",
               "description": "Framework de análisis de red para generación de logs estructurados"
+            },
+            {
+              "name": "mthcht Suspicious Ports list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_ports_list.csv",
+              "description": "Lista de puertos no estándar y conocidos en infraestructura C2 y malware"
+            },
+            {
+              "name": "mthcht Suspicious HTTP User-Agents list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_http_user_agents_list.csv",
+              "description": "User agents HTTP asociados a herramientas de ataque, RATs y frameworks C2"
             }
           ]
         }
@@ -1119,6 +1149,30 @@
               "type": "url",
               "url": "https://github.com/hasherezade/hollows_hunter",
               "description": "Detección de process hollowing e inyección de PE en memoria"
+            },
+            {
+              "name": "mthcht Suspicious Windows Services list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_services_names_list.csv",
+              "description": "Nombres de servicios Windows asociados a malware y herramientas de ataque"
+            },
+            {
+              "name": "mthcht Suspicious Windows Tasks list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_tasks_list.csv",
+              "description": "Tareas programadas sospechosas usadas para persistencia por malware conocido"
+            },
+            {
+              "name": "mthcht Suspicious Named Pipes list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_named_pipe_list.csv",
+              "description": "Named pipes asociados a frameworks C2 (Cobalt Strike, Metasploit) y malware"
+            },
+            {
+              "name": "mthcht Hijacklibs lookup (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/Hijacklibs/hijacklibs_list.csv",
+              "description": "Lookup CSV de rutas de DLL hijacking para correlación en SIEM/Splunk"
             }
           ]
         },
@@ -1215,6 +1269,24 @@
               "type": "url",
               "url": "https://github.com/nturley3/zeek-kerberos-haters-guide",
               "description": "Hunting Kerberos con Zeek: SPNs, rc4-hmac, Kerberoasting"
+            },
+            {
+              "name": "mthcht AD Critical Permissions list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/tree/main/Lists/permissions/AD",
+              "description": "Permisos y privilegios críticos de Active Directory relevantes para privilege hunting"
+            },
+            {
+              "name": "mthcht Entra ID Critical Permissions list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/tree/main/Lists/permissions/EntraID",
+              "description": "Permisos críticos de Microsoft Entra ID (Azure AD) para hunting de identidad cloud"
+            },
+            {
+              "name": "mthcht AWS Critical Permissions list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/tree/main/Lists/permissions/AWS",
+              "description": "Permisos IAM de AWS de alto riesgo para hunting de privilege escalation en cloud"
             }
           ]
         },
@@ -1533,6 +1605,24 @@
               "type": "url",
               "url": "https://www.aldeid.com/wiki/BinText",
               "description": "Extractor de strings de binarios, útil en análisis estático inicial"
+            },
+            {
+              "name": "mthcht Suspicious Mutex list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_mutex_names_list.csv",
+              "description": "Nombres de mutex conocidos asociados a familias de malware específicas"
+            },
+            {
+              "name": "mthcht LOLDrivers list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/Drivers/loldrivers_list.csv",
+              "description": "Lista completa de LOLDrivers (drivers legítimos abusados) con hashes para detección"
+            },
+            {
+              "name": "mthcht Malicious Bootloaders list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/Drivers/malicious_bootloaders_list.csv",
+              "description": "Bootloaders maliciosos con hashes, incluye datos de bootloaders.io"
             }
           ]
         },
@@ -1761,6 +1851,12 @@
               "type": "url",
               "url": "https://docs.google.com/spreadsheets/d/1-10Y0xTO3QmuF90QHeyYXpWpXnEwj405q9hhBd4RK_I/edit#gid=0",
               "description": "Hoja de cálculo comunitaria con hunts documentadas y técnicas de búsqueda"
+            },
+            {
+              "name": "mthcht RMM Detection Patterns list (F)",
+              "type": "url",
+              "url": "https://github.com/mthcht/awesome-lists/blob/main/Lists/RMM/RMM_detection_patterns_list.csv",
+              "description": "Patrones de detección para 50+ herramientas RMM usadas como C2 por atacantes"
             }
           ]
         }
